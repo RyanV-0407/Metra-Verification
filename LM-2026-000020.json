@@ -1,0 +1,13 @@
+{
+  "certificate_number": "LM-2026-000020",
+  "evidence_hash": "9469dc1e6a40274053763fc542f205715e3fa34a67b1ecaa436a91bc6c7d1120",
+  "details": {
+    "certificate_number": "LM-2026-000020",
+    "session_id": 20,
+    "instrument_serial": "IND-WS-2026-001",
+    "accuracy_class": "III",
+    "approved_by": "admin1",
+    "issued_at": "2026-12-08T07:40:12.483316+00:00",
+    "notes": "good to go"
+  }
+}
